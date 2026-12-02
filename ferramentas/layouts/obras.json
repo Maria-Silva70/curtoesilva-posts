@@ -222,5 +222,48 @@
     "sub": "Visita e orçamento sem custo."
    }
   ]
+ },
+ "dez-teto-mofo": {
+  "style": "A",
+  "slides": [
+   {
+    "kind": "photo",
+    "img": "fotos-obras/teto-mofo/antes.jpg",
+    "pos": "center 45%",
+    "chip": "OBRA REAL · BANHEIRO",
+    "kicker": "TETO COM MOFO",
+    "head": "Mofo verde *tomando o teto*",
+    "size": 104,
+    "body": "Arraste e veja como ficou →"
+   },
+   {
+    "kind": "split",
+    "imgs": [
+     "fotos-obras/teto-mofo/antes.jpg",
+     "fotos-obras/teto-mofo/depois.jpg"
+    ],
+    "kicker": "MESMO TETO",
+    "head": "Antes e *depois*"
+   },
+   {
+    "kind": "content",
+    "num": "01",
+    "kicker": "POR QUE APARECE",
+    "head": "Vapor + pouca *ventilação*",
+    "body": "O vapor do chuveiro sobe e fica preso no teto. Com pouca ventilação, a umidade não sai e o mofo cresce."
+   },
+   {
+    "kind": "content",
+    "num": "02",
+    "kicker": "O ERRO MAIS COMUM",
+    "head": "Pintar *por cima*",
+    "body": "Tinta em cima do mofo esconde por pouco tempo. Tem que limpar bem e tratar antes de pintar."
+   },
+   {
+    "kind": "cta",
+    "head": "Mofo no seu banheiro? *A gente resolve.*",
+    "sub": "Visita e orçamento sem custo."
+   }
+  ]
  }
 }
