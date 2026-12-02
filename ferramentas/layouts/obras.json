@@ -265,5 +265,85 @@
     "sub": "Visita e orçamento sem custo."
    }
   ]
+ },
+ "dez-drywall-porta": {
+  "style": "B",
+  "slides": [
+   {
+    "kind": "photo",
+    "img": "fotos-obras/drywall-porta/depois.jpg",
+    "chip": "OBRA REAL",
+    "marks": [
+     [
+      619,
+      700,
+      700,
+      600,
+      "PORTA NOVA"
+     ],
+     [
+      269,
+      676,
+      90,
+      560,
+      "DRYWALL"
+     ]
+    ],
+    "kicker": "FECHAMENTO DE VÃO",
+    "head": "Vão aberto virou *parede com porta*",
+    "size": 92,
+    "body": "Arraste e veja o antes →"
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/drywall-porta/antes.jpg",
+    "chip": "ANTES",
+    "marks": [
+     [
+      820,
+      520,
+      560,
+      430,
+      "VÃO ABERTO"
+     ]
+    ],
+    "kicker": "COMO ERA",
+    "head": "Cômodo aberto *para o corredor*",
+    "body": "Um vão largo, sem parede e sem porta."
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/drywall-porta/depois.jpg",
+    "chip": "DEPOIS",
+    "status": "CONCLUÍDO",
+    "kicker": "COMO FICOU",
+    "head": "Drywall + *porta instalada*",
+    "body": "Vão fechado em drywall e porta nova com batente e fechadura."
+   },
+   {
+    "kind": "content",
+    "kicker": "POR QUE DRYWALL",
+    "head": "Parede nova *sem quebradeira*",
+    "checks": [
+     [
+      "Obra mais rápida",
+      "RÁPIDO"
+     ],
+     [
+      "Bem menos sujeira",
+      "LIMPO"
+     ],
+     [
+      "Pronta para pintar",
+      "ACABAMENTO"
+     ]
+    ]
+   },
+   {
+    "kind": "cta",
+    "head": "Quer dividir um ambiente? *A gente faz.*",
+    "sub": "Visita e orçamento sem custo."
+   }
+  ]
  }
 }
