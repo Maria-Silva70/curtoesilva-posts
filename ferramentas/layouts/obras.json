@@ -208,12 +208,13 @@
    },
    {
     "kind": "photo",
-    "img": "fotos-obras/muro-santa-lucia/m05.jpg",
+    "img": "fotos-obras/muro-santa-lucia/m02.jpg",
+    "pos": "85% center",
     "chip": "DEPOIS",
     "status": "CORRIGIDO",
     "kicker": "PASSO 5",
-    "head": "Pintura *só onde mexemos*",
-    "body": "A pedido do cliente, pintamos apenas a área do reparo."
+    "head": "Muro *firme e pintado*",
+    "body": "Trincas tratadas, cortes fechados e acabamento com pintura."
    },
    {
     "kind": "cta",
