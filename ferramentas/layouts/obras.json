@@ -345,5 +345,65 @@
     "sub": "Visita e orçamento sem custo."
    }
   ]
+ },
+ "fixado-todos-servicos": {
+  "style": "A",
+  "slides": [
+   {
+    "kind": "photo",
+    "img": "docs/img/vitrine-google.jpg",
+    "pos": "center 35%",
+    "chip": "CURTO E SILVA · BH",
+    "kicker": "DO BÁSICO AO ACABAMENTO",
+    "head": "Fazemos *todos os tipos* de serviço",
+    "size": 100,
+    "body": "Arraste e veja o que a gente faz →"
+   },
+   {
+    "kind": "content",
+    "kicker": "CONSTRUIR",
+    "head": "Do alicerce *à laje*",
+    "bullets": [
+     "Construção e ampliação",
+     "Alvenaria e concreto",
+     "Muros e reforço de estrutura"
+    ]
+   },
+   {
+    "kind": "content",
+    "kicker": "REFORMAR",
+    "head": "Casa *de cara nova*",
+    "bullets": [
+     "Banheiro e cozinha",
+     "Pisos e revestimentos",
+     "Drywall, gesso e portas"
+    ]
+   },
+   {
+    "kind": "content",
+    "kicker": "CONSERTAR",
+    "head": "Problema *resolvido de vez*",
+    "bullets": [
+     "Elétrica e hidráulica",
+     "Telhado, calha e rufo",
+     "Infiltração, mofo e trincas"
+    ]
+   },
+   {
+    "kind": "content",
+    "kicker": "ACABAMENTO",
+    "head": "O detalhe *que aparece*",
+    "bullets": [
+     "Pintura interna e externa",
+     "Texturas e efeitos especiais",
+     "Fachada renovada"
+    ]
+   },
+   {
+    "kind": "cta",
+    "head": "Do pequeno reparo *à obra completa*",
+    "sub": "Visita e orçamento sem custo."
+   }
+  ]
  }
 }
