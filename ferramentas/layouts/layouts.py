@@ -81,7 +81,19 @@ def callout(x,y,lx,ly,label):
 <svg class=a style="left:0;top:0" width=1080 height=1350><line x1={x} y1={y} x2={lx} y2={ly} stroke="{col}" stroke-width=3 stroke-dasharray="8 6"/></svg>
 <div class=a style="left:{lx}px;top:{ly-28}px;background:#05070Add;border-left:6px solid {col};padding:10px 18px;font:700 30px BC;letter-spacing:.18em">{label}</div>"""
 SPOTS=[(560,830,760,700),(420,1015,680,1150),(230,828,380,1230),(700,960,780,1060),(330,960,90,1110)]
+def photoB(c,n,t):
+    img=R+c['img']; pos=c.get('pos','center'); last=n==t
+    h=CSS.replace('BG','#05070A')+f"""<div class=a style="inset:0;background:url({img}) {pos}/cover"></div>
+<div class=a style="inset:0;background:linear-gradient(180deg,#05070Ad9 0%,#05070A33 14%,transparent 24%,transparent 54%,#05070Acc 72%,#05070A 88%)"></div>{CORN}{top(n,t)}"""
+    if c.get('chip'):
+        col={'ANTES':'#FF3B30','DEPOIS':'#34E07A'}.get(c['chip'],'#5CE1FF')
+        h+=f'<div class=a style="left:70px;top:190px;background:#05070Add;border-left:8px solid {col};padding:10px 22px;font:700 32px BC;letter-spacing:.2em;color:{col}">{c["chip"]}</div>'
+    for x,y,lx,ly,lab in c.get('marks',[]): h+=callout(x,y,lx,ly,lab)
+    st=c.get('status')
+    h+=f"""<div class=a style="left:70px;right:70px;bottom:{c.get('bottom',110)}px">{'<div style="font:700 28px BC;letter-spacing:.3em;color:#34E07A;margin-bottom:10px">STATUS: '+st+'</div>' if st else ''}<div style="font:600 28px BC;letter-spacing:.35em;color:#5CE1FF">{c.get('kicker','')}</div><div class=h style="font-size:{c.get('size',92)}px;margin-top:12px">{hi(c['head'])}</div>{'<div style="font:500 35px/1.38 IN;color:#D6DEE8;margin-top:20px">'+hi(c['body'])+'</div>' if c.get('body') else ''}</div>{foot(last)}</body></html>"""
+    return h
 def B(c,n,t):
+    if c['kind']=='photo': return photoB(c,n,t)
     bg=CSS.replace('BG',HUD)+f'<div class=a style="inset:0;{GRIDC}"></div>'+CORN+top(n,t)
     if c['kind']=='cover':
         cs=''.join(callout(*SPOTS[i],l) for i,l in enumerate(c.get('callouts',[])))

@@ -101,5 +101,125 @@
     "sub": "Visita e orçamento sem custo."
    }
   ]
+ },
+ "dez-muro-santa-lucia": {
+  "style": "B",
+  "slides": [
+   {
+    "kind": "photo",
+    "img": "fotos-obras/muro-santa-lucia/m13.jpg",
+    "chip": "OBRA REAL · SANTA LÚCIA, BH",
+    "marks": [
+     [
+      600,
+      560,
+      700,
+      470,
+      "TRINCA"
+     ]
+    ],
+    "kicker": "TRATAMENTO DE TRINCAS",
+    "head": "Trinca em muro *não se resolve com massa*",
+    "size": 96,
+    "body": "Arraste e veja o que foi feito de verdade →"
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/muro-santa-lucia/m12.jpg",
+    "chip": "ANTES",
+    "marks": [
+     [
+      560,
+      560,
+      680,
+      470,
+      "TRINCA ABERTA"
+     ]
+    ],
+    "kicker": "COMO ESTAVA",
+    "head": "Do topo *até perto do chão*",
+    "body": "Trinca larga e aberta. Massa por cima só esconde por um tempo."
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/muro-santa-lucia/m14.jpg",
+    "chip": "COSTURA",
+    "marks": [
+     [
+      600,
+      486,
+      720,
+      400,
+      "GRAMPO DE AÇO"
+     ]
+    ],
+    "kicker": "PASSO 1",
+    "head": "Costura *com aço*",
+    "body": "Cortes na horizontal, barra de aço atravessando a trinca e argamassa. As duas partes do muro voltam a trabalhar juntas."
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/muro-santa-lucia/m15.jpg",
+    "chip": "COSTURA",
+    "kicker": "PASSO 1",
+    "head": "Em cada ponto *que trincou*",
+    "body": "A costura foi feita em todos os pontos que precisavam, não só onde aparecia mais."
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/muro-santa-lucia/m21.jpg",
+    "chip": "A TRINCA MAIOR",
+    "kicker": "PASSO 2",
+    "head": "Onde a trinca *era maior*",
+    "body": "Abrimos o muro até a base para fazer o reforço."
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/muro-santa-lucia/m18.jpg",
+    "chip": "TUBULÃO",
+    "kicker": "PASSO 2",
+    "head": "Base firme *no chão*",
+    "body": "Escavamos um tubulão para dar apoio ao muro na trinca maior."
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/muro-santa-lucia/m20.jpg",
+    "chip": "AMARRAÇÃO",
+    "marks": [
+     [
+      500,
+      700,
+      640,
+      600,
+      "FORMA"
+     ]
+    ],
+    "kicker": "PASSO 3",
+    "head": "Muro *amarrado* de novo",
+    "body": "Forma montada para amarrar o muro de cima a baixo."
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/muro-santa-lucia/m16.jpg",
+    "chip": "FECHAMENTO",
+    "kicker": "PASSO 4",
+    "head": "Cortes *fechados*",
+    "body": "Todos os cortes fechados e a superfície acertada para receber a pintura."
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/muro-santa-lucia/m05.jpg",
+    "chip": "DEPOIS",
+    "status": "CORRIGIDO",
+    "kicker": "PASSO 5",
+    "head": "Pintura *só onde mexemos*",
+    "body": "A pedido do cliente, pintamos apenas a área do reparo."
+   },
+   {
+    "kind": "cta",
+    "head": "Muro trincado? *A gente trata a causa.*",
+    "sub": "Visita e orçamento sem custo."
+   }
+  ]
  }
 }
