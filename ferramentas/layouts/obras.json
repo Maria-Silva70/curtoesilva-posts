@@ -54,5 +54,52 @@
     "sub": "Visita e orçamento sem custo."
    }
   ]
+ },
+ "dez-banheiro-reparos": {
+  "style": "A",
+  "slides": [
+   {
+    "kind": "photo",
+    "img": "fotos-obras/recebidas-0212/03.jpg",
+    "pos": "center 40%",
+    "chip": "OBRA REAL · BANHEIRO",
+    "kicker": "PEQUENOS REPAROS",
+    "head": "4 reparos, *1 visita*",
+    "size": 112,
+    "body": "Arraste e veja o que foi feito →"
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/recebidas-0212/02.jpg",
+    "pos": "center 55%",
+    "chip": "1 · REJUNTE",
+    "kicker": "PAREDE, PISO E BOX",
+    "head": "Rejunte *refeito*",
+    "body": "Rejunte velho escurece, solta e deixa a água passar. Refazer protege o revestimento."
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/recebidas-0212/04.jpg",
+    "pos": "center 30%",
+    "chip": "2 · CUBA",
+    "kicker": "TROCA DA CUBA",
+    "head": "Cuba *nova*",
+    "body": "Cuba trocada e bem assentada na bancada."
+   },
+   {
+    "kind": "photo",
+    "img": "fotos-obras/recebidas-0212/05.jpg",
+    "pos": "center 35%",
+    "chip": "3 E 4 · VÁLVULA E SIFÃO",
+    "kicker": "O QUE FICA ESCONDIDO",
+    "head": "Válvula e sifão *trocados*",
+    "body": "Embaixo da pia é onde começa o vazamento e o mau cheiro. Peça nova, problema resolvido."
+   },
+   {
+    "kind": "cta",
+    "head": "Pequeno reparo *também* é com a gente",
+    "sub": "Visita e orçamento sem custo."
+   }
+  ]
  }
 }
