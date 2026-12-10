@@ -397,5 +397,200 @@
 "head": "Piso de concreto acabado.",
 "sub": "Passagem firme e segura para pessoas e animais.",
 "top": 0.6
+},
+{
+"id": "1801-checkup",
+"date": "18/01",
+"h": 10,
+"kind": "photo",
+"src": "fotos-obras/telhado/rufo-vista.jpg",
+"tag": "CHECKUP SEM CUSTO",
+"head": "Janeiro chove todo dia. O telhado aguenta?",
+"sub": "Avaliação de telhado, calha e infiltração sem custo.",
+"top": 0.5
+},
+{
+"id": "2001-dica-raio",
+"date": "20/01",
+"h": 10,
+"kind": "text",
+"tag": "DICA DE SEGURANÇA",
+"head": "Tempestade chegando? Tire da tomada.",
+"hl": "tomada",
+"sub": "Raio e oscilação queimam TV, geladeira e roteador. Desligue o que é sensível e fique longe de fio caído."
+},
+{
+"id": "2201-quarto",
+"date": "22/01",
+"h": 10,
+"kind": "photo",
+"src": "fotos-obras/jaragua/dcc8c92b.jpg",
+"tag": "ANTES E DEPOIS",
+"head": "Quarto renovado no Jaraguá, BH.",
+"sub": "Parede refeita e ambiente pronto para morar.",
+"src2": "fotos-obras/jaragua/0a18cfb5.jpg",
+"top": 0.5
+},
+{
+"id": "2501-orcamento",
+"date": "25/01",
+"h": 10,
+"kind": "text",
+"tag": "ORÇAMENTO SEM CUSTO",
+"head": "Reforma em 2027? Comece pela visita.",
+"hl": "visita",
+"sub": "A gente vai até você, avalia e passa o orçamento sem custo."
+},
+{
+"id": "2701-dica-ralo",
+"date": "27/01",
+"h": 10,
+"kind": "text",
+"tag": "DICA DE SAÚDE",
+"head": "Cheiro de esgoto no banheiro?",
+"hl": "esgoto",
+"sub": "Sifão seco ou ralo sem fecho deixa o gás subir. Pode dar enjoo e atrai barata. Jogue água e, se voltar, chame quem entende."
+},
+{
+"id": "2901-drywall",
+"date": "29/01",
+"h": 10,
+"kind": "photo",
+"src": "fotos-obras/drywall-porta/antes.jpg",
+"tag": "ANTES E DEPOIS",
+"head": "Vão aberto virou parede com porta.",
+"sub": "Drywall e porta nova, sem quebradeira.",
+"src2": "fotos-obras/drywall-porta/depois.jpg",
+"top": 0.5
+},
+{
+"id": "0102-checkup-laje",
+"date": "01/02",
+"h": 10,
+"kind": "text",
+"tag": "CHECKUP SEM CUSTO",
+"head": "Mancha na laje depois da chuva?",
+"hl": "laje",
+"sub": "Avaliamos laje, terraço e infiltração sem custo, antes de virar obra grande."
+},
+{
+"id": "0302-dica-escada",
+"date": "03/02",
+"h": 10,
+"kind": "text",
+"tag": "DICA DE SEGURANÇA",
+"head": "Subir no telhado sem equipamento?",
+"hl": "telhado",
+"sub": "Queda de telhado machuca feio. Sem escada firme, cinto e calçado certo, deixe com quem tem equipamento."
+},
+{
+"id": "0502-muro",
+"date": "05/02",
+"h": 10,
+"kind": "photo",
+"src": "fotos-obras/muro-santa-lucia/m12.jpg",
+"tag": "ANTES E DEPOIS",
+"head": "Trinca no muro? Tratamos a causa.",
+"sub": "Costura, amarração e pintura no Santa Lúcia.",
+"src2": "fotos-obras/muro-santa-lucia/m05.jpg",
+"top": 0.4
+},
+{
+"id": "0802-fachada",
+"date": "08/02",
+"h": 10,
+"kind": "photo",
+"src": "fotos-obras/jaragua/97d04ed1.jpg",
+"tag": "ORÇAMENTO SEM CUSTO",
+"head": "Reforma ou ampliação?",
+"sub": "A gente avalia. Visita e orçamento sem custo.",
+"top": 0.4
+},
+{
+"id": "1002-dica-ferro",
+"date": "10/02",
+"h": 10,
+"kind": "text",
+"tag": "DICA DE SEGURANÇA",
+"head": "Ferro aparecendo na laje ou viga?",
+"hl": "Ferro",
+"sub": "Ferragem enferrujada perde força e solta concreto. Não cubra com massa: chame quem avalie a estrutura."
+},
+{
+"id": "1202-donaclara",
+"date": "12/02",
+"h": 10,
+"kind": "photo",
+"src": "fotos-obras/dona-clara/antes-1.jpg",
+"tag": "ANTES E DEPOIS",
+"head": "Parede lisa virou parede de destaque.",
+"sub": "Decor Color com toque perolado no Dona Clara.",
+"src2": "fotos-obras/dona-clara/depois-1.jpg",
+"top": 0.4
+},
+{
+"id": "1502-pintura",
+"date": "15/02",
+"h": 10,
+"kind": "photo",
+"src": "fotos-obras/jaragua/2a64e7f1.jpg",
+"tag": "ORÇAMENTO SEM CUSTO",
+"head": "Fachada desbotada ou manchada?",
+"sub": "Pintura externa com visita e orçamento sem custo.",
+"top": 0.3
+},
+{
+"id": "1702-dica-caixa",
+"date": "17/02",
+"h": 10,
+"kind": "text",
+"tag": "DICA DE SAÚDE",
+"head": "Caixa d'água limpa a cada 6 meses.",
+"hl": "6 meses",
+"sub": "Tampada e limpa, ela não junta sujeira nem mosquito da dengue. Caixa aberta ou suja é risco de saúde."
+},
+{
+"id": "1902-subsolo",
+"date": "19/02",
+"h": 10,
+"kind": "photo",
+"src": "fotos-obras/jaragua/c2d6e593.jpg",
+"tag": "ANTES E DEPOIS",
+"head": "Subsolo no Jaraguá, do reparo ao acabamento.",
+"sub": "Obra real em BH, etapa por etapa.",
+"src2": "fotos-obras/jaragua/9730e48c.jpg",
+"top": 0.5
+},
+{
+"id": "2202-orcamento-foto",
+"date": "22/02",
+"h": 10,
+"kind": "text",
+"tag": "ORÇAMENTO SEM CUSTO",
+"head": "Mande uma foto. A gente responde.",
+"hl": "foto",
+"sub": "Chame no WhatsApp com a foto do problema e receba orientação e orçamento sem custo."
+},
+{
+"id": "2402-dica-forro",
+"date": "24/02",
+"h": 10,
+"kind": "text",
+"tag": "DICA DE SEGURANÇA",
+"head": "Forro com mancha amarela ou barriga?",
+"hl": "barriga",
+"sub": "Pode ser água acumulada em cima. Gesso molhado pode cair. Saia de baixo e chame quem avalie."
+},
+{
+"id": "2602-tetomofo",
+"date": "26/02",
+"h": 10,
+"kind": "photo",
+"src": "fotos-obras/teto-mofo/antes.jpg",
+"tag": "ANTES E DEPOIS",
+"head": "Mofo no teto do banheiro? Tratamos a causa.",
+"sub": "Limpeza, tratamento e pintura nova.",
+"src2": "fotos-obras/teto-mofo/depois.jpg",
+"top": 0.5
 }
 ]

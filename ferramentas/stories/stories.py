@@ -86,10 +86,14 @@ def ep_story(ep,folder,tag,head,sub):
     textblock(d,1250,tag,head,sub,hs=84)
     footer(d,''); return im
 S=json.load(open(os.path.join(os.path.dirname(__file__),'stories.json')))
+import sys
+ALL='--all' in sys.argv
+n=0
 for s in S:
+    if not ALL and os.path.exists(P+'stories/serie/'+s['id']+'.jpg'): continue
     k=s['kind']
     if k=='photo': im=photo_story(s['src'],s['tag'],s['head'],s['sub'],s.get('crop'),s.get('top',0.3),s.get('y0',0.0),s.get('src2'))
     elif k=='text': im=text_story(s['tag'],s['head'],s['sub'],s.get('hl'))
     else: im=ep_story(s['ep'],s['folder'],s['tag'],s['head'],s['sub'])
-    im.save(P+'stories/serie/'+s['id']+'.jpg',quality=92)
-print(len(S))
+    im.save(P+'stories/serie/'+s['id']+'.jpg',quality=92); n+=1
+print(n,'geradas')
