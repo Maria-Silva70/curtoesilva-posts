@@ -1,0 +1,130 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BC;src:url(BarlowCondensed-ExtraBold.ttf);font-weight:800}
+@font-face{font-family:BC;src:url(BarlowCondensed-Bold.ttf);font-weight:700}
+@font-face{font-family:BC;src:url(BarlowCondensed-SemiBold.ttf);font-weight:600}
+@font-face{font-family:B;src:url(Barlow-Medium.ttf);font-weight:500}
+@font-face{font-family:B;src:url(Barlow-SemiBold.ttf);font-weight:600}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:#05070A;overflow:hidden;font-family:B;color:#fff}
+.abs{position:absolute}
+#grid{left:0;top:0;width:1080px;height:1920px;background-image:linear-gradient(rgba(92,225,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(92,225,255,.06) 1px,transparent 1px);background-size:60px 60px}
+.corner{width:70px;height:70px;border-color:#5CE1FF;border-style:solid;opacity:.8}
+.big{font-family:BC;font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:1px}
+.lbl{font-family:BC;font-weight:600;letter-spacing:6px;font-size:34px}
+.sc{display:none}
+.ph{overflow:hidden;border:3px solid rgba(92,225,255,.5);border-radius:18px;background:#111}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.tag{font-family:BC;font-weight:700;font-size:40px;letter-spacing:4px;padding:6px 22px;border-radius:8px}
+.or{color:#FF6A1A}.cy{color:#5CE1FF}.gr{color:#34E07A}
+</style></head><body>
+<div id="grid" class="abs"></div>
+<div class="abs corner" style="left:40px;top:40px;border-width:6px 0 0 6px"></div>
+<div class="abs corner" style="right:40px;top:40px;border-width:6px 6px 0 0"></div>
+<div class="abs corner" style="left:40px;bottom:40px;border-width:0 0 6px 6px"></div>
+<div class="abs corner" style="right:40px;bottom:40px;border-width:0 6px 6px 0"></div>
+<div id="hud" class="abs lbl cy" style="left:110px;top:70px;font-size:30px">CURTO E SILVA · 2026</div>
+<div id="hudr" class="abs lbl cy" style="right:110px;top:70px;font-size:30px;text-align:right"></div>
+
+<!-- abertura -->
+<div id="s0" class="sc abs" style="left:0;top:0;width:1080px;height:1920px">
+  <img id="lg0" src="logo.png" class="abs" style="left:390px;top:430px;width:300px;height:300px;border-radius:50%">
+  <div id="o1" class="abs big" style="left:80px;top:820px;width:920px;text-align:center;font-size:150px">O ano foi <span class="or">curto.</span></div>
+  <div id="o2" class="abs big" style="left:80px;top:1130px;width:920px;text-align:center;font-size:120px">O compromisso,<br><span class="or">não.</span></div>
+</div>
+
+<!-- obras -->
+<div id="s1" class="sc abs" style="left:0;top:0;width:1080px;height:1920px">
+  <div id="otit" class="abs big" style="left:90px;top:150px;width:900px;font-size:92px"></div>
+  <div id="osub" class="abs lbl or" style="left:92px;top:255px;font-size:36px"></div>
+  <div id="pa" class="abs ph" style="left:90px;top:330px;width:900px;height:690px"><img id="ia"></div>
+  <div id="pd" class="abs ph" style="left:90px;top:1060px;width:900px;height:690px"><img id="id"></div>
+  <div id="ta" class="abs tag" style="left:120px;top:360px;background:#05070Acc;color:#fff">ANTES</div>
+  <div id="td" class="abs tag" style="left:120px;top:1090px;background:#34E07A;color:#05070A">DEPOIS</div>
+  <div id="scan" class="abs" style="left:90px;width:900px;height:6px;background:#5CE1FF;box-shadow:0 0 30px 8px rgba(92,225,255,.7)"></div>
+  <div id="cnt" class="abs lbl cy" style="left:92px;top:1790px;font-size:32px"></div>
+</div>
+
+<!-- série -->
+<div id="s2" class="sc abs" style="left:0;top:0;width:1080px;height:1920px">
+  <div class="abs big" style="left:90px;top:190px;width:900px;font-size:110px">Teve até <span class="or">série</span></div>
+  <div class="abs lbl cy" style="left:92px;top:320px;font-size:40px">CURTO E SILVA RESOLVE · 5 EPISÓDIOS EM 2026</div>
+  <div id="e1" class="abs ph" style="left:60px;top:430px;width:300px;height:533px"><img src="e1.jpg"></div>
+  <div id="e2" class="abs ph" style="left:390px;top:430px;width:300px;height:533px"><img src="e2.jpg"></div>
+  <div id="e3" class="abs ph" style="left:720px;top:430px;width:300px;height:533px"><img src="e3.jpg"></div>
+  <div class="abs big" style="left:90px;top:1060px;width:900px;font-size:76px;line-height:1.05">Goteira, lodo,<br>trinca, mofo<br>e <span class="or">gambiarra.</span></div>
+  <div class="abs" style="left:92px;top:1380px;width:900px;font-size:44px;color:#cfd8e0">Problema de verdade, explicado<br>do jeito que todo mundo entende.</div>
+</div>
+
+<!-- números -->
+<div id="s3" class="sc abs" style="left:0;top:0;width:1080px;height:1920px">
+  <div class="abs lbl cy" style="left:92px;top:240px;font-size:40px">2026 EM NÚMEROS</div>
+  <div id="n1" class="abs" style="left:90px;top:330px"><div class="big or" style="font-size:230px" id="v1">0</div><div class="lbl" style="font-size:44px">SEGUIDORES NO INSTAGRAM</div></div>
+  <div id="n2" class="abs" style="left:90px;top:700px"><div class="big" style="font-size:230px"><span id="v2">0</span> <span class="or">★</span></div><div class="lbl" style="font-size:44px">NO GOOGLE · 9 AVALIAÇÕES, TODAS 5 ESTRELAS</div></div>
+  <div id="n3" class="abs" style="left:90px;top:1070px"><div class="big cy" style="font-size:230px" id="v3">0</div><div class="lbl" style="font-size:44px">PUBLICAÇÕES COM OBRA REAL E DICA</div></div>
+  <div id="n4" class="abs big" style="left:90px;top:1500px;width:900px;font-size:80px">BH · Contagem · <span class="or">Nova Lima</span></div>
+</div>
+
+<!-- virada -->
+<div id="s4" class="sc abs" style="left:0;top:0;width:1080px;height:1920px">
+  <div id="y26" class="abs big" style="left:0;top:520px;width:1080px;text-align:center;font-size:300px;color:#5CE1FF">2026</div>
+  <div id="v1t" class="abs big" style="left:60px;top:960px;width:960px;text-align:center;font-size:150px">Ano novo.</div>
+  <div id="v2t" class="abs big or" style="left:60px;top:1130px;width:960px;text-align:center;font-size:130px">Velho compromisso.</div>
+</div>
+
+<!-- fechamento -->
+<div id="s5" class="sc abs" style="left:0;top:0;width:1080px;height:1920px">
+  <div id="ring" class="abs" style="left:350px;top:230px;width:380px;height:380px;border-radius:50%;border:6px dashed #FF6A1A"></div>
+  <img src="logo.png" class="abs" style="left:380px;top:260px;width:320px;height:320px;border-radius:50%">
+  <div id="f1" class="abs big" style="left:70px;top:700px;width:940px;text-align:center;font-size:84px;line-height:1.05">A nova geração continua honrando o <span class="or">velho compromisso.</span></div>
+  <div id="f2" class="abs big cy" style="left:0;top:1060px;width:1080px;text-align:center;font-size:150px">Bem-vindo, 2027!</div>
+  <div id="f3" class="abs" style="left:140px;top:1300px;width:800px;text-align:center;background:#FF6A1A;border-radius:20px;padding:26px 0"><div class="big" style="font-size:84px;color:#05070A">(31) 99984-6776</div><div class="lbl" style="font-size:32px;color:#05070A">WHATSAPP · VISITA E ORÇAMENTO SEM CUSTO</div></div>
+  <div id="f4" class="abs lbl" style="left:0;top:1560px;width:1080px;text-align:center;font-size:40px">BH · CONTAGEM · NOVA LIMA</div>
+  <div id="f5" class="abs lbl cy" style="left:0;top:1640px;width:1080px;text-align:center;font-size:30px">@CURTOESILVA</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x));const seg=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+function fade(el,t,a,b,dy){const k=eo(seg(t,a,b));el.style.opacity=k;el.style.transform=`translateY(${(1-k)*(dy||60)}px)`}
+const O=[
+ {t:'Quarto renovado',s:'REFORMA · JARAGUÁ, BH',a:'q_a',d:'q_d'},
+ {t:'Subsolo recuperado',s:'REFORMA COMPLETA · JARAGUÁ',a:'s_a',d:'s_d'},
+ {t:'Muro firme de novo',s:'TRINCA E ESTRUTURA · SANTA LÚCIA',a:'m_a',d:'m_d'},
+ {t:'Parede com textura',s:'TEXTURA PEROLADA · DONA CLARA, BH',a:'c_a',d:'c_d'},
+ {t:'Teto sem mofo',s:'BANHEIRO · TRATAMENTO E PINTURA',a:'t_a',d:'t_d'},
+ {t:'Porta nova no vão',s:'DRYWALL E PORTA',a:'d_a',d:'d_d'}];
+// cronograma
+const T0=3.6, OD=2.6, T1=T0+O.length*OD; // obras até 22.0
+const T2=T1+3.2; // série até 25.2
+const T3=T2+3.6; // números até 28.8
+const T4=T3+3.0; // virada até 31.8
+window.DUR=T4+4.4; // fechamento até 36.2
+let last=-1;
+window.render=function(t){
+ ['s0','s1','s2','s3','s4','s5'].forEach(s=>$(s).style.display='none');
+ const sc=t<T0?0:t<T1?1:t<T2?2:t<T3?3:t<T4?4:5;$('s'+sc).style.display='block';
+ $('hudr').textContent=['RETROSPECTIVA','OBRAS REAIS','SÉRIE','NÚMEROS','2027','2027'][sc];
+ $('grid').style.backgroundPosition=`0 ${t*40}px`;
+ if(sc==0){const k=eo(seg(t,0,.7));$('lg0').style.opacity=k;$('lg0').style.transform=`scale(${.6+.4*k}) rotate(${(1-k)*-90}deg)`;fade($('o1'),t,.4,1.1);fade($('o2'),t,1.4,2.1);
+   const out=seg(t,T0-.35,T0);$('s0').style.opacity=1-out;}
+ if(sc==1){const i=Math.min(O.length-1,Math.floor((t-T0)/OD)),lt=t-T0-i*OD,o=O[i];
+   if(last!==i){$('ia').src=o.a+'.jpg';$('id').src=o.d+'.jpg';$('otit').innerHTML=o.t;$('osub').textContent=o.s;last=i;}
+   $('cnt').textContent=`OBRA ${String(i+1).padStart(2,'0')} / ${String(O.length).padStart(2,'0')}`;
+   fade($('otit'),lt,0,.35,40);fade($('osub'),lt,.05,.4,40);
+   const ka=eo(seg(lt,0,.35));$('pa').style.opacity=ka;$('pa').style.transform=`translateX(${(1-ka)*-200}px)`;$('ta').style.opacity=ka;
+   const r=eio(seg(lt,.55,1.25));$('pd').style.clipPath=`inset(0 0 ${(1-r)*100}% 0)`;$('td').style.opacity=seg(lt,1.1,1.3);
+   $('scan').style.top=(1060+690*r)+'px';$('scan').style.opacity=(r>0&&r<1)?1:0;
+   const out=seg(lt,OD-.2,OD);$('s1').style.opacity=1-out;}
+ if(sc==2){const lt=t-T1;['e1','e2','e3'].forEach((e,j)=>{const k=eo(seg(lt,.1+j*.18,.6+j*.18));$(e).style.opacity=k;$(e).style.transform=`translateY(${(1-k)*120}px)`});
+   $('s2').style.opacity=seg(lt,0,.25)*(1-seg(lt,T2-T1-.25,T2-T1));}
+ if(sc==3){const lt=t-T2;fade($('n1'),lt,0,.4);fade($('n2'),lt,.5,.9);fade($('n3'),lt,1,1.4);fade($('n4'),lt,1.6,2);
+   $('v1').textContent='+'+Math.round(1100*eo(seg(lt,0,1.2))).toLocaleString('pt-BR');
+   $('v2').textContent=(5*eo(seg(lt,.5,1.5))).toFixed(1).replace('.',',');
+   $('v3').textContent='+'+Math.round(130*eo(seg(lt,1,2)));
+   $('s3').style.opacity=1-seg(lt,T3-T2-.25,T3-T2);}
+ if(sc==4){const lt=t-T3;const k=seg(lt,.2,1.1);$('y26').textContent=k<.5?'2026':'2027';$('y26').style.transform=`scaleY(${Math.abs(1-2*k)||.02})`;$('y26').style.color=k<.5?'#5CE1FF':'#FF6A1A';
+   fade($('v1t'),lt,.9,1.4);fade($('v2t'),lt,1.4,1.9);$('s4').style.opacity=1-seg(lt,2.75,3);}
+ if(sc==5){const lt=t-T4;$('ring').style.transform=`rotate(${lt*60}deg)`;$('s5').style.opacity=seg(lt,0,.3);
+   fade($('f1'),lt,.2,.7);fade($('f2'),lt,.8,1.3);fade($('f3'),lt,1.3,1.8);fade($('f4'),lt,1.7,2.1);fade($('f5'),lt,1.9,2.3);}
+};
+</script></body></html>
