@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BC;src:url(BarlowCondensed-ExtraBold.ttf);font-weight:800}
+@font-face{font-family:BC;src:url(BarlowCondensed-SemiBold.ttf);font-weight:600}
+@font-face{font-family:B;src:url(Barlow-Medium.ttf);font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:B;color:#fff;background:#05070A}
+.full{position:absolute;inset:0;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,10,.5) 0%,rgba(5,7,10,0) 20%,rgba(5,7,10,.05) 50%,rgba(5,7,10,.92) 100%)}
+.chip{position:absolute;font-family:BC;font-weight:600;letter-spacing:5px;font-size:30px;padding:10px 20px;border-radius:40px;background:rgba(5,7,10,.55);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.25)}
+.or{color:#FF6A1A}.dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:#FF6A1A;margin-right:12px}
+.title{position:absolute;left:70px;right:70px;bottom:250px;font-family:BC;font-weight:800;text-transform:uppercase;line-height:.95;font-size:104px}
+.body{position:absolute;left:72px;right:70px;bottom:120px;font-size:38px;line-height:1.3;opacity:.92}
+.foot{position:absolute;left:70px;right:70px;bottom:50px;display:flex;justify-content:space-between;font-family:BC;font-weight:600;letter-spacing:4px;font-size:28px;opacity:.9}
+.n{position:absolute;right:70px;top:70px;font-family:BC;font-weight:600;font-size:30px;letter-spacing:4px;padding:10px 20px;border-radius:40px;background:rgba(5,7,10,.55)}
+.inset{position:absolute;right:70px;top:170px;width:300px;height:380px;border-radius:20px;overflow:hidden;border:4px solid #fff;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.inset img{width:100%;height:100%;object-fit:cover}
+</style></head><body>
+<div class="full" id="bg"></div><div class="shade"></div>
+<div class="chip" id="chip" style="left:70px;top:70px"></div><div class="n" id="n"></div>
+<div class="inset" id="ins" style="display:none"><img id="insimg"></div>
+<div class="title" id="t"></div><div class="body" id="b"></div>
+<div class="foot"><span>@CURTOESILVA</span><span class="or" id="cta">ARRASTE →</span></div>
+<script>
+const S={
+ 2:{bg:'c_m15.jpg',pos:'center 40%',chip:'1 · COSTURA',t:'Barra de aço <span class="or">atravessando a trinca</span>',b:'Cortes na horizontal, um acima do outro, com barra de aço amarrando os dois lados da parede.'},
+ 3:{bg:'c_m18.jpg',pos:'center',chip:'2 · TUBULÃO',t:'Base nova <span class="or">na trinca maior</span>',b:'Escavamos ao pé do muro e fizemos um tubulão para firmar a base onde o muro estava cedendo.'},
+ 4:{bg:'c_m20.jpg',pos:'65% center',chip:'3 · AMARRAÇÃO',t:'Muro amarrado <span class="or">de cima a baixo</span>',b:'Forma e concreto ligando a parede à base nova. Agora o muro trabalha como uma peça só.'},
+ 5:{bg:'c_m10.jpg',pos:'center 45%',chip:'4 · FECHAMENTO',ins:'c_m11.jpg',t:'Trinca <span class="or">fechada</span>',b:'Todos os cortes fechados com argamassa, com a estrutura já amarrada por dentro.'},
+ 6:{bg:'c_m01.jpg',pos:'60% center',chip:'<span class="dot"></span>MURO FIRME DE NOVO',t:'Quer o seu muro <span class="or">firme assim?</span>',b:'Visita e orçamento sem custo: (31) 99984-6776<br>BH · Contagem · Nova Lima',cta:'PEÇA SUA VISITA →'}};
+const k=location.search.slice(1),s=S[k];
+bg.style.backgroundImage=`url(${s.bg})`;bg.style.backgroundPosition=s.pos;chip.innerHTML=s.chip;n.textContent=k+'/6';t.innerHTML=s.t;b.innerHTML=s.b;if(s.cta)cta.textContent=s.cta;
+if(s.ins){ins.style.display='block';insimg.src=s.ins}
+</script></body></html>
