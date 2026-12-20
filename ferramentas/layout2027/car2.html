@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BC;src:url(BarlowCondensed-ExtraBold.ttf);font-weight:800}
+@font-face{font-family:BC;src:url(BarlowCondensed-SemiBold.ttf);font-weight:600}
+@font-face{font-family:B;src:url(Barlow-Medium.ttf);font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:B;color:#fff;background:#05070A}
+.full{position:absolute;inset:0;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,10,.5) 0%,rgba(5,7,10,0) 20%,rgba(5,7,10,.05) 50%,rgba(5,7,10,.92) 100%)}
+.chip{position:absolute;font-family:BC;font-weight:600;letter-spacing:5px;font-size:30px;padding:10px 20px;border-radius:40px;background:rgba(5,7,10,.55);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.25)}
+.or{color:#FF6A1A}.dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:#FF6A1A;margin-right:12px}
+.title{position:absolute;left:70px;right:70px;bottom:250px;font-family:BC;font-weight:800;text-transform:uppercase;line-height:.95;font-size:104px}
+.body{position:absolute;left:72px;right:70px;bottom:120px;font-size:38px;line-height:1.3;opacity:.92}
+.foot{position:absolute;left:70px;right:70px;bottom:50px;display:flex;justify-content:space-between;font-family:BC;font-weight:600;letter-spacing:4px;font-size:28px;opacity:.9}
+.n{position:absolute;right:70px;top:70px;font-family:BC;font-weight:600;font-size:30px;letter-spacing:4px;padding:10px 20px;border-radius:40px;background:rgba(5,7,10,.55)}
+.inset{position:absolute;right:70px;top:170px;width:300px;height:380px;border-radius:20px;overflow:hidden;border:4px solid #fff;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.inset img{width:100%;height:100%;object-fit:cover}
+.li{font-family:BC;font-weight:800;font-size:74px;text-transform:uppercase;margin:0 0 34px;display:flex;align-items:center;gap:30px}.num{display:inline-flex;width:90px;height:90px;border-radius:50%;background:#FF6A1A;color:#05070A;align-items:center;justify-content:center;font-size:54px;flex:none}</style></head><body>
+<div class="full" id="bg"></div><div class="shade"></div>
+<div class="chip" id="chip" style="left:70px;top:70px"></div><div class="n" id="n"></div>
+<div class="inset" id="ins" style="display:none"><img id="insimg"><div class="chip" id="inl" style="left:14px;bottom:14px;font-size:22px;padding:5px 12px"></div></div><div id="lst" style="display:none;position:absolute;left:70px;right:70px;top:300px"></div>
+<div class="title" id="t"></div><div class="body" id="b"></div>
+<div class="foot"><span>@CURTOESILVA</span><span class="or" id="cta">ARRASTE →</span></div>
+<script>
+const P={
+banheiro:{1:{bg:'banheiro-teto-depois-1.jpg',pos:'center 35%',chip:'<span class="dot"></span>OBRA REAL · BURITIS, BH',ins:'banheiro-teto-antes.jpg',inslabel:'ANTES',t:'Do teto tomado de mofo <span class="or">ao teto limpo</span>',b:'Banheiro no Buritis: tratamento completo, da causa ao acabamento.'},
+ 2:{bg:'banheiro-teto-antes.jpg',pos:'center 40%',chip:'ANTES',t:'Mofo <span class="or">no teto inteiro</span>',b:'Manchas escuras, umidade e trinca no concreto. Pintar por cima não ia resolver.'},
+ 3:{bg:'banheiro-teto-antes.jpg',pos:'center 60%',dark:1,chip:'O QUE FIZEMOS',list:['Revisão de vazamento','Retirada completa do mofo','Impermeabilização','Pintura antimofo'],t:'Tratamento <span class="or">completo</span>',b:''},
+ 4:{bg:'banheiro-teto-depois-2.jpg',pos:'center 35%',chip:'DEPOIS',t:'Teto <span class="or">branco e seco</span>',b:'Mesmo banheiro, mesmo ângulo: box, janela e pastilha no lugar.'},
+ 5:{bg:'quina-depois.jpg',pos:'center 60%',chip:'E AINDA',ins:'quina-antes.jpg',inslabel:'ANTES',t:'Quina da parede <span class="or">refeita</span>',b:'O reboco quebrado perto do rodapé também foi recuperado.'},
+ 6:{bg:'banheiro-teto-depois-1.jpg',pos:'center 30%',dark:1,chip:'<span class="dot"></span>CURTO E SILVA',t:'Mofo no seu banheiro? <span class="or">A gente resolve.</span>',b:'Visita e orçamento sem custo: (31) 99984-6776<br>BH · Contagem · Nova Lima',cta:'PEÇA SUA VISITA →'}},
+sala:{1:{bg:'sala-parede-depois.jpg',pos:'center 45%',chip:'<span class="dot"></span>OBRA REAL · BURITIS, BH',ins:'sala-parede-antes.jpg',inslabel:'ANTES',t:'Parede <span class="or">recuperada</span>',b:'Sala no Buritis: do reparo aberto à parede pronta.'},
+ 2:{bg:'sala-parede-antes.jpg',pos:'60% center',chip:'ANTES',t:'Parede <span class="or">aberta</span>',b:'A área danificada foi aberta para tratar o problema na origem, não só esconder.'},
+ 3:{bg:'sala-parede-antes.jpg',pos:'65% center',dark:1,chip:'O QUE FIZEMOS',list:['Revisão de vazamento','Impermeabilização','Reboco novo','Massa e pintura'],t:'Reparo <span class="or">completo</span>',b:''},
+ 4:{bg:'sala-parede-depois.jpg',pos:'center 45%',chip:'DEPOIS',t:'Parede <span class="or">pronta</span>',b:'Parede lisa, pintada e com o quadro de volta no lugar.'},
+ 5:{bg:'sala-parede-depois.jpg',pos:'70% center',dark:1,chip:'<span class="dot"></span>CURTO E SILVA',t:'Parede com problema? <span class="or">A gente resolve.</span>',b:'Visita e orçamento sem custo: (31) 99984-6776<br>BH · Contagem · Nova Lima',cta:'PEÇA SUA VISITA →'}}};
+const q=new URLSearchParams(location.search),post=q.get('p'),k=q.get('i'),s=P[post][k],tot=Object.keys(P[post]).length;
+bg.style.backgroundImage=`url(${s.bg})`;bg.style.backgroundPosition=s.pos;chip.innerHTML=s.chip;n.textContent=k+'/'+tot;t.innerHTML=s.t;b.innerHTML=s.b;if(s.cta)cta.textContent=s.cta;
+if(s.ins){ins.style.display='block';insimg.src=s.ins;inl.textContent=s.inslabel||''}
+if(s.dark){document.querySelector('.shade').style.background='rgba(5,7,10,.78)'}
+if(s.list){lst.style.display='block';lst.innerHTML=s.list.map((x,i)=>`<div class="li"><span class="num">${i+1}</span>${x}</div>`).join('')}
+if(!s.b){b.style.display='none'}
+</script></body></html>

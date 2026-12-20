@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});
+for(const [post,n] of [['banheiro',6],['sala',5]])for(let i=1;i<=n;i++){await p.goto('file://'+process.cwd()+`/car2.html?p=${post}&i=${i}`);await p.waitForTimeout(500);await p.screenshot({path:`${post}-${i}.jpg`,type:'jpeg',quality:92});}await b.close();})();
